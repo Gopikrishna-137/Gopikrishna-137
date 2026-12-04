@@ -1,27 +1,38 @@
-# Hi, I'm Gopikrishna! 👋
+# Hi, I'm Gopikrishna 👋
 
-🎓 B.Tech Student – Artificial Intelligence & Machine Learning
+### Aspiring AI & Machine Learning Engineer | Python Developer
 
-💻 Aspiring AIML Engineer
+I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning (AIML).
 
-### About Me
-- 🌱 Learning Python and Machine Learning
-- 🤖 Interested in Artificial Intelligence
-- 💡 Building Python projects
-- 🎯 Preparing for software engineering placements
+- 🎓 Currently pursuing B.Tech in AIML
+- 💻 Learning Python, Machine Learning and Web Development
+- 🚀 Building practical Python projects
+- 🌱 Improving my problem-solving and programming skills
+- 🎯 Goal: Become an AI & Machine Learning Engineer
 
-### Technical Skills
-- Python
-- HTML
-- CSS
-- JavaScript
-- Machine Learning (Learning)
+### 🛠️ Technical Skills
 
-### Projects
-- Student Management System (Python + JSON)
+- **Languages:** Python, SQL
+- **AI/ML:** Machine Learning (Learning)
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
 
-### Goals
-- Improve problem-solving skills
-- Learn Data Structures and Algorithms
-- Build real-world AIML projects
+### 📂 My Projects
 
+**1. Student Management System**
+- Python-based application
+- Add, view, search and manage student records
+- JSON file handling
+
+**2. Expense Tracker**
+- Python-based expense management
+- Track and search expenses
+- Monthly expense summaries
+
+### 📫 Connect With Me
+
+- GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
+
+---
+
+⭐ Thank you for visiting my profile!
