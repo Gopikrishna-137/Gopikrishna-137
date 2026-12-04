@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Gopikrishna! 👋
 
-<!--
-**Gopikrishna-137/Gopikrishna-137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student – Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+💻 Aspiring AIML Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Learning Python and Machine Learning
+- 🤖 Interested in Artificial Intelligence
+- 💡 Building Python projects
+- 🎯 Preparing for software engineering placements
+
+### Technical Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Machine Learning (Learning)
+
+### Projects
+- Student Management System (Python + JSON)
+
+### Goals
+- Improve problem-solving skills
+- Learn Data Structures and Algorithms
+- Build real-world AIML projects
+
